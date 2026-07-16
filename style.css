@@ -1,0 +1,30 @@
+body 
+{
+        background-color:lightgrey;
+            font-family:'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        div 
+        {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        img 
+        {
+        length:150px; 
+        width:200px; 
+        border-radius:50%; 
+        border: 5px solid white;
+        }
+        h1
+        { color:darkblue;
+            font-size: 2.2rem;
+            margin: 0;
+        }
+        h2
+        { color:darkcyan;p
+            adding-bottom: 4px;
+        }
